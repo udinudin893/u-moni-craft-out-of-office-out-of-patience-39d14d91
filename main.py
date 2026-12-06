@@ -15,6 +15,7 @@ LINE = (
 )
 
 assert 1 <= len(LINE) <= 160, f"LINE must be 1-160 chars, got {len(LINE)}"
+assert "\n" not in LINE and "\r" not in LINE, "LINE must be a single line"
 
 
 def main() -> None:
